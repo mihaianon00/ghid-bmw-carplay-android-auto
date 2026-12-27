@@ -1,0 +1,10 @@
+# Ghid: CarPlay și Android Auto pe navigația originală BMW
+
+Ghid pentru începători: alegi navigația mașinii (CIC, NBT, NBT EVO, EntryNav2, iDrive 7/8) și vezi ce soluții gratuite
+există, pe ce mașini s-au încercat și ce îți trebuie.
+
+- **Pagina:** https://mihaianon00.github.io/ghid-bmw-carplay-android-auto/
+- **Descarcă:** [ghid-bmw-carplay-android-auto.html](ghid-bmw-carplay-android-auto.html) (un singur fișier, se deschide în orice browser)
+
+Datele vin din paginile oficiale ale proiectelor, la 27 decembrie 2026. Proiectele se schimbă aproape zilnic: verifică
+pagina fiecărui proiect înainte să instalezi. Toate sunt neoficiale și experimentale; le folosești pe propriul risc.
