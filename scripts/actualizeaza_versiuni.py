@@ -31,6 +31,11 @@ REPOS = [
     "pachi81/GlucoDataHandler",
 ]
 
+# Doar urmărite: NU apar în ghid, dar o schimbare la ele deschide tot un issue de notificare.
+WATCH = {
+    "DennexA/NBT-Carplay-AndroidAuto": "reîmpachetare valinet fără sursă; verifică dacă a publicat codul (surse/analiza-dennexa.md)",
+}
+
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 try:
     sys.stdout.reconfigure(encoding="utf-8")
@@ -47,9 +52,9 @@ def get(url):
         return json.load(r)
 
 
-def info(repo):
+def info(repo, commits=False):
     try:
-        rel = get(f"https://api.github.com/repos/{repo}/releases?per_page=5")
+        rel = [] if commits else get(f"https://api.github.com/repos/{repo}/releases?per_page=5")
         rel = [r for r in rel if not r.get("draft")]
         if rel:
             r = rel[0]
@@ -71,14 +76,15 @@ def main():
         with open(path, encoding="utf-8") as f:
             old = json.load(f).get("proiecte", {})
     new = {}
-    for repo in REPOS:
-        i = info(repo)
+    for repo in REPOS + list(WATCH):
+        i = info(repo, commits=repo in WATCH)  # la cele urmărite: ultimul commit (ex. publicarea sursei)
         new[repo] = i if i else old.get(repo)
     changes = []
     for repo, i in new.items():
         o = old.get(repo)
         if i and o and (i.get("tag"), i.get("date")) != (o.get("tag"), o.get("date")):
-            changes.append(f"- **{repo}**: {o.get('tag') or o.get('date')} → **{i.get('tag') or i.get('date')}** ({i.get('date')}) {i.get('url')}")
+            note = f" — _doar urmărit, nu e în ghid: {WATCH[repo]}_" if repo in WATCH else ""
+            changes.append(f"- **{repo}**: {o.get('tag') or o.get('date')} → **{i.get('tag') or i.get('date')}** ({i.get('date')}) {i.get('url')}{note}")
     if new == old:
         print("Nicio schimbare.")
         return
