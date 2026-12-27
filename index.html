@@ -289,7 +289,7 @@ show(start);
 const lab={ok:'merge',part:'cu condiții',exp:'experimental'};
 const table=()=>{document.querySelector('#all tbody').innerHTML=Object.entries(S).flatMap(([k,v])=>v.sol.map(id=>{const p=P[id],r=repoOf(p.u),x=V&&V.proiecte&&V.proiecte[r];return `<tr><td><a href="${e(p.u)}">${e(p.t)}</a></td><td>${e(v.n)}</td><td>${e(p.w)}</td><td><span class="tag ${p.st[0]}">${e(lab[p.st[0]])}</span>${x?`<br><span class="small">${e(x.tag||'')} · ${e(fd(x.date))}</span>`:''}</td></tr>`})).join('')};
 table();
-fetch('versiuni.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.proiecte)return;V=j;const cur=document.querySelector('.unit[aria-pressed=true]');if(cur)show(cur.dataset.k);table();const a=document.getElementById('auto');if(a)a.textContent=`Versiunile proiectelor se verifică automat în fiecare zi; ultima verificare: ${fd(j.verificat)}.`}).catch(()=>{});
+fetch('versiuni.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.proiecte)return;V=j;const cur=document.querySelector('.unit[aria-pressed=true]');if(cur)show(cur.dataset.k);table();const a=document.getElementById('auto');if(a)a.textContent=`Versiunile proiectelor se verifică automat în fiecare zi; lista s-a schimbat ultima dată pe ${fd(j.verificat)}.`}).catch(()=>{});
 }
 </script>
 </body>
