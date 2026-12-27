@@ -162,9 +162,32 @@ figcaption{font-size:14px;color:var(--muted);margin-top:8px}
 </div>
 </section>
 
+<section class="band alt" id="hardware">
+<div class="wrap">
+<h2>6. Ce cabluri și adaptoare să cumperi</h2>
+<p>Strâns din documentația proiectelor și din rapoartele proprietarilor. Cel mai des, problemele vin de la <b>cablu</b>, nu de la software.</p>
+<h3>Pentru toate unitățile</h3>
+<div class="tbl"><table class="stack"><thead><tr><th>Ce</th><th>Recomandare</th><th>Ce au pățit alții</th></tr></thead><tbody>
+<tr><td><b>Cablu ENET</b> (OBD → rețea)</td><td>Unul de calitate, cu mufa RJ45 bine prinsă. În laptop direct în portul de rețea sau printr-un adaptor USB-Ethernet bun. După ce l-ai băgat, nu-l mai mișca.</td><td>Cablurile ieftine se rup lângă mufa RJ45: ping cu pierderi, SSH nu se conectează, deși E-Sys mai merge (raport JayJay #198). La noi, un adaptor USB-Ethernet Realtek a cedat pe unele porturi USB și a mers după ce l-am mutat.</td></tr>
+<tr><td><b>Cablu USB pentru telefon</b></td><td>Scurt, de date (nu doar de încărcare), dintr-o bucată, direct în portul USB al mașinii, fără prelungitoare sau hub-uri.</td><td>Un cablu lung, vechi, din două bucăți dădea deconectări la Android Auto (X4 F26). Un alt proprietar: „repornea mereu, era cablul defect” (JayJay #231). Pe iPhone ajută și „Limit supplied power”.</td></tr>
+<tr><td><b>Stick USB</b> (pentru SSH sau CIC)</td><td>FAT32, de cel mult 32 GB, USB 2. Pregătit din NBT CarPlay.</td><td>Unele software-uri NBT nu primesc stick-ul; NBT CarPlay 1.2.5 spune ce să încerci.</td></tr>
+</tbody></table></div>
+<h3>Wireless, pe fiecare unitate</h3>
+<div class="tbl"><table class="stack"><thead><tr><th>Navigație</th><th>Ce cumperi</th><th>Testat în</th><th>Nu cumpăra</th></tr></thead><tbody>
+<tr><td><b>NBT</b> (valinet)</td><td>Stick Wi-Fi USB: <b>TP-Link Archer T2U Nano</b> (AC600, cel mai folosit) sau, mai rapide, <b>Archer T3U</b>, <b>T3U Nano</b>, <b>Mercusys MA30N</b>. Merg și T2U v3 și T2U Plus. Stick-ul stă în USB, deci telefonul se încarcă dintr-o priză de 12 V sau wireless.</td><td>T2U Nano: F10, F11, F30, F31. T3U: F10, F22. T3U Nano: F15, F25. MA30N: F11, F34. T2U v3 / Plus: F32.</td><td>Archer T2U simplu și T3U Plus (alt ID, nerecunoscute), TX10UB, T600UB, TL-WN823N, stick-uri ieftine de 2,4 GHz.</td></tr>
+<tr><td><b>NBT</b>, Android Auto cu cutiuță</td><td>Adaptor „wired to wireless” pentru Android Auto: <b>E-Boda AA30</b> (aprox. 18 €), <b>Zouhoe</b>, <b>PWAYTEK 2-in-1</b>, <b>Pico</b>.</td><td>E-Boda AA30 în testele valinet; Zouhoe (valinet #195); PWAYTEK de pe Amazon (JayJay #231); Pico de pe Amazon UK, F20 M135i (JayJay #91).</td><td>Keetec Mini Cube (rămâne în modul CarPlay). Motorola MA2: a mers cu un Android 13, nu cu un Android 17. Pentru CarPlay pe NBT, nicio cutiuță nu merge.</td></tr>
+<tr><td><b>NBT</b>, CarPlay wireless</td><td><b>Radxa ZERO 3W</b> + card microSD de 16 GB+ (sau Raspberry Pi 3 A+). Se pregătește din NBT CarPlay.</td><td>Mașina autorului NBT CarPlay (NBT original, iPhone).</td><td>Cutiuțe Carlinkit, Ottocast și altele „wireless CarPlay”.</td></tr>
+<tr><td><b>CIC</b>, CarPlay wireless</td><td><b>TP-Link Archer T2UB Nano</b> (cu B: are și Bluetooth, cip RTL8821CU).</td><td>Proiectul bmw-cic-mmi.</td><td>T2U Nano fără B: nu are Bluetooth, nu merge pe CIC.</td></tr>
+<tr><td><b>NBT EVO</b></td><td>Nimic în plus: Android Auto (NBT-AAD) folosește Wi-Fi-ul CarPlay din fabrică.</td><td>Mașinile cu CarPlay deja activ.</td><td></td></tr>
+<tr><td><b>EntryNav2</b></td><td>De obicei nimic: folosește Wi-Fi-ul CarPlay al mașinii. Fără el, cablu USB.</td><td>G20, G21, G31, X4 G02 wireless; F20 de referință cu o cutiuță pentru CarPlay.</td><td>Pe un X1 F48 fără Wi-Fi, cutiuța de CarPlay nu s-a conectat (EntryNav2-CarPlay #72).</td></tr>
+</tbody></table></div>
+<p class="small"><b>De unde:</b> proprietarii care au spus au cumpărat de pe Amazon (UK, DE) și, pentru E-Boda AA30, dintr-un magazin din România. Cumpără de unde poți vedea exact modelul și poți returna. Producătorii schimbă uneori cipul fără să schimbe numele: înainte să pui stick-ul în mașină, verifică în Windows ID-ul USB (Device Manager → adaptorul → Details → Hardware Ids), de exemplu <code>USB\VID_2357&amp;PID_011E</code> la T2U Nano.</p>
+</div>
+</section>
+
 <section class="band glu" id="diabet">
 <div class="wrap">
-<h2>6. Pentru diabetici: glicemia pe ecranul BMW-ului</h2>
+<h2>7. Pentru diabetici: glicemia pe ecranul BMW-ului</h2>
 <p>Un avantaj mai puțin știut: odată ce ai Android Auto pe navigația originală, poți vedea <b>glicemia de la senzor (Dexcom, FreeStyle Libre și altele) chiar pe ecranul mașinii</b>, lângă hartă. Fără să iei telefonul în mână.</p>
 <div class="mocks">
 <figure>
