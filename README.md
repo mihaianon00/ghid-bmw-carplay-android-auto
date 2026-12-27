@@ -8,3 +8,5 @@ există, pe ce mașini s-au încercat și ce îți trebuie.
 
 Datele vin din paginile oficiale ale proiectelor, la 27 decembrie 2026. Proiectele se schimbă aproape zilnic: verifică
 pagina fiecărui proiect înainte să instalezi. Toate sunt neoficiale și experimentale; le folosești pe propriul risc.
+
+Versiunile proiectelor se verifică automat zilnic (GitHub Actions, `.github/workflows/versiuni.yml`) și se scriu în `versiuni.json`, pe care pagina îl afișează. Când apare o versiune nouă se deschide un issue de notificare.

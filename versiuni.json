@@ -1,0 +1,138 @@
+{
+ "verificat": "2026-12-27",
+ "proiecte": {
+  "valinet/nbt-aacp": {
+   "tag": "v2026.12.27.174-f564d09d",
+   "name": "2026.12.27.174-f564d09d",
+   "date": "2026-12-27",
+   "pre": true,
+   "url": "https://github.com/valinet/nbt-aacp/releases/tag/v2026.12.27.174-f564d09d"
+  },
+  "JayJay3071/nbt-android-auto": {
+   "tag": "v2026.12.14",
+   "name": "NBT Android Auto 2026.12.14 (pre-release): arrival time in the cluster, slots A/B, menu entry under Multimedia",
+   "date": "2026-12-14",
+   "pre": true,
+   "url": "https://github.com/JayJay3071/nbt-android-auto/releases/tag/v2026.12.14"
+  },
+  "kdrcoding/bmw-headunit-carplay": {
+   "tag": "v1.2.5",
+   "name": "NBT CarPlay 1.2.5",
+   "date": "2026-12-25",
+   "pre": false,
+   "url": "https://github.com/kdrcoding/bmw-headunit-carplay/releases/tag/v1.2.5"
+  },
+  "aurimelisprojects/nbt-wireless": {
+   "tag": "v2026.12.25",
+   "name": "nbt-wireless v2026.12.25",
+   "date": "2026-12-25",
+   "pre": false,
+   "url": "https://github.com/aurimelisprojects/nbt-wireless/releases/tag/v2026.12.25"
+  },
+  "Kammelleon/myNBT-iD4-Apps": {
+   "tag": "v1.3.3",
+   "name": "myNBT Apps Manager 1.3.3",
+   "date": "2026-12-25",
+   "pre": false,
+   "url": "https://github.com/Kammelleon/myNBT-iD4-Apps/releases/tag/v1.3.3"
+  },
+  "mmsa-tech/nbt-tool": {
+   "tag": "1.6.8",
+   "name": "NBT Tool 1.6.8",
+   "date": "2026-12-26",
+   "pre": false,
+   "url": "https://github.com/mmsa-tech/nbt-tool/releases/tag/1.6.8"
+  },
+  "cosminr86/f10-idrive-dashboard": {
+   "tag": "v1.3.0-test.1",
+   "name": "F10 iDrive Dashboard v1.3.0-test.1 (test build, not tried in a car)",
+   "date": "2026-12-25",
+   "pre": true,
+   "url": "https://github.com/cosminr86/f10-idrive-dashboard/releases/tag/v1.3.0-test.1"
+  },
+  "st1ng/nbtevo-carplay-advanced": {
+   "tag": "v2.0.0-rc.1",
+   "name": "2.0.0-rc.1 (bootloop guard for turn-by-turn only installs)",
+   "date": "2026-12-21",
+   "pre": true,
+   "url": "https://github.com/st1ng/nbtevo-carplay-advanced/releases/tag/v2.0.0-rc.1"
+  },
+  "Sq00ky/Supra-iDrive6-Android-Auto": {
+   "tag": "v1.9.133",
+   "name": "v1.9.133",
+   "date": "2026-12-15",
+   "pre": false,
+   "url": "https://github.com/Sq00ky/Supra-iDrive6-Android-Auto/releases/tag/v1.9.133"
+  },
+  "LeongKY/HUD-Plus": {
+   "tag": "v1.0.7-g30.3",
+   "name": "HUD Plus G30 v1.0.7-g30.3",
+   "date": "2026-12-20",
+   "pre": true,
+   "url": "https://github.com/LeongKY/HUD-Plus/releases/tag/v1.0.7-g30.3"
+  },
+  "CalgonDD/Custom-ID6-Apps": {
+   "tag": "v2.1.2",
+   "name": "v2.1.2 (new: Tyres app, 18 more languages, wider car support)",
+   "date": "2026-12-25",
+   "pre": false,
+   "url": "https://github.com/CalgonDD/Custom-ID6-Apps/releases/tag/v2.1.2"
+  },
+  "Jiraiya43/EntryNav2-Android-Auto": {
+   "tag": "v1.2.0-rc.8",
+   "name": "EntryNav2 (EntryEvo) Android Auto 1.2.0-rc.8",
+   "date": "2026-12-26",
+   "pre": true,
+   "url": "https://github.com/Jiraiya43/EntryNav2-Android-Auto/releases/tag/v1.2.0-rc.8"
+  },
+  "oguzkarcan/EntryNav2-CarPlay": {
+   "tag": "v0.4.4-beta.3",
+   "name": "v0.4.4-beta.3",
+   "date": "2026-12-25",
+   "pre": true,
+   "url": "https://github.com/oguzkarcan/EntryNav2-CarPlay/releases/tag/v0.4.4-beta.3"
+  },
+  "CallMeLewis/EntryNav-Apps": {
+   "tag": "v0.1.3",
+   "name": "EntryNav-Apps 0.1.3",
+   "date": "2026-11-24",
+   "pre": false,
+   "url": "https://github.com/CallMeLewis/EntryNav-Apps/releases/tag/v0.1.3"
+  },
+  "wdijahah/bmw-cic-mmi": {
+   "tag": "2026.12.19-pr3dev",
+   "name": "2026.12.19-pr3dev",
+   "date": "2026-12-26",
+   "pre": false,
+   "url": "https://github.com/wdijahah/bmw-cic-mmi/releases/tag/2026.12.19-pr3dev"
+  },
+  "josemalm32/bmw-cic-androidauto": {
+   "tag": "1.1.4-rc2",
+   "name": "1.1.4-rc2 (test version)",
+   "date": "2026-12-26",
+   "pre": true,
+   "url": "https://github.com/josemalm32/bmw-cic-androidauto/releases/tag/1.1.4-rc2"
+  },
+  "robertnisipeanu/mgu-store": {
+   "tag": "robertn_store@0.9.66",
+   "name": "Store 0.9.66",
+   "date": "2026-12-26",
+   "pre": false,
+   "url": "https://github.com/robertnisipeanu/mgu-store/releases/tag/robertn_store%400.9.66"
+  },
+  "pachi81/GlucoDataAuto": {
+   "tag": "2.2.1",
+   "name": "2.2.1",
+   "date": "2026-11-24",
+   "pre": false,
+   "url": "https://github.com/pachi81/GlucoDataAuto/releases/tag/2.2.1"
+  },
+  "pachi81/GlucoDataHandler": {
+   "tag": "2.5.1.1",
+   "name": "version 2.5.1.1",
+   "date": "2026-12-21",
+   "pre": false,
+   "url": "https://github.com/pachi81/GlucoDataHandler/releases/tag/2.5.1.1"
+  }
+ }
+}

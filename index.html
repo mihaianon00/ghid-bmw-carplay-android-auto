@@ -85,6 +85,7 @@ figcaption{font-size:14px;color:var(--muted);margin-top:8px}
 .toast b{display:block;font-size:1.3em}.toast span{font-size:.85em;color:#ccc}
 .toast div{display:flex;gap:6px;margin-top:6px}.toast u{text-decoration:none;background:#c7d2fe;color:#1e1b4b;border-radius:999px;padding:3px 10px;font-size:.85em}.toast u+u{background:#3a3a3a;color:#fff}
 .small{font-size:14px;color:var(--muted)}
+.ver{margin:10px 0 0;font-size:14px;color:var(--ink)}
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px;margin-top:10px}
 .two ol{padding-left:20px}
 .warn{background:var(--pink);padding:12px 14px;border-radius:6px}
@@ -237,6 +238,7 @@ figcaption{font-size:14px;color:var(--muted);margin-top:8px}
 <footer class="band alt">
 <div class="wrap">
 <p><a href="ghid-bmw-carplay-android-auto.html" download="ghid-bmw-carplay-android-auto.html"><b>Descarcă ghidul</b></a> (un singur fișier, se deschide în orice browser) · <a href="https://github.com/mihaianon00/ghid-bmw-carplay-android-auto">pagina pe GitHub</a></p>
+<p id="auto">Pe pagina online, versiunile proiectelor se verifică automat în fiecare zi.</p>
 <p>Surse: paginile GitHub ale fiecărui proiect (secțiunile de compatibilitate și rapoartele proprietarilor) și manualul NBT CarPlay 1.2.3. Stare la 27 decembrie 2026: proiectele se schimbă aproape zilnic, verifică pagina proiectului înainte să instalezi.</p>
 </div>
 </footer>
@@ -273,14 +275,21 @@ mgustore:{t:'mgu Store + MGU-SSH',u:'https://github.com/robertnisipeanu/mgu-stor
 const e=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const units=document.getElementById('units'),det=document.getElementById('detail');
 units.innerHTML=Object.entries(S).map(([k,v])=>`<button class="unit" id="u-${k}" data-k="${k}" aria-pressed="false"><b>${e(v.n)}</b><span>${e(v.s)}</span></button>`).join('');
-const card=id=>{const p=P[id];return `<article class="sol"><div><h3><a href="${e(p.u)}">${e(p.t)}</a></h3><p>${e(p.w)}</p><ul>${p.d.map(x=>`<li>${e(x)}</li>`).join('')}</ul></div><div class="side"><span class="tag ${p.st[0]}">${e(p.st[1])}</span><br><b>Îți trebuie:</b> ${e(p.r)}</div></article>`};
+const repoOf=u=>{const m=/github\.com\/([^/]+\/[^/#?]+)/.exec(u);return m?m[1]:''};
+let V=null;
+const months=['ian','feb','mar','apr','mai','iun','iul','aug','sep','oct','noi','dec'];
+const fd=s=>{const m=/^(\d{4})-(\d\d)-(\d\d)$/.exec(s||'');return m?`${+m[3]} ${months[+m[2]-1]} ${m[1]}`:''};
+const ver=id=>{const r=repoOf(P[id].u),v=V&&V.proiecte&&V.proiecte[r];if(!v)return '';return `<p class="ver">Ultima versiune: <a href="${e(v.url)}">${e(v.tag||'commit')}</a>${v.pre?' (pre-release)':''} · ${e(fd(v.date))}</p>`};
+const card=id=>{const p=P[id];return `<article class="sol"><div><h3><a href="${e(p.u)}">${e(p.t)}</a></h3><p>${e(p.w)}</p><ul>${p.d.map(x=>`<li>${e(x)}</li>`).join('')}</ul></div><div class="side"><span class="tag ${p.st[0]}">${e(p.st[1])}</span><br><b>Îți trebuie:</b> ${e(p.r)}${ver(id)}</div></article>`};
 const show=k=>{const v=S[k];for(const b of units.children)b.setAttribute('aria-pressed',b.dataset.k===k);det.innerHTML=`<div class="head"><div><h2>${e(v.n)}: ${v.sol.length} ${v.sol.length===1?'soluție':'soluții'}</h2><p>${e(v.how)}</p></div><dl class="facts"><div><dt>Ani</dt><dd>${e(v.when)}</dd></div><div><dt>Mașini</dt><dd>${e(v.cars)}</dd></div><div><dt>Cum o recunoști</dt><dd>${e(v.look)}</dd></div></dl></div>${v.sol.map(card).join('')}`;try{localStorage.setItem('ghid-unit',k)}catch(_){}};
 units.addEventListener('click',ev=>{const b=ev.target.closest('.unit');if(b)show(b.dataset.k)});
 let start='nbt';try{const s=localStorage.getItem('ghid-unit');if(s&&S[s])start=s}catch(_){}
 const h=location.hash.slice(1);if(S[h])start=h;
 show(start);
 const lab={ok:'merge',part:'cu condiții',exp:'experimental'};
-document.querySelector('#all tbody').innerHTML=Object.entries(S).flatMap(([k,v])=>v.sol.map(id=>{const p=P[id];return `<tr><td><a href="${e(p.u)}">${e(p.t)}</a></td><td>${e(v.n)}</td><td>${e(p.w)}</td><td><span class="tag ${p.st[0]}">${e(lab[p.st[0]])}</span></td></tr>`})).join('');
+const table=()=>{document.querySelector('#all tbody').innerHTML=Object.entries(S).flatMap(([k,v])=>v.sol.map(id=>{const p=P[id],r=repoOf(p.u),x=V&&V.proiecte&&V.proiecte[r];return `<tr><td><a href="${e(p.u)}">${e(p.t)}</a></td><td>${e(v.n)}</td><td>${e(p.w)}</td><td><span class="tag ${p.st[0]}">${e(lab[p.st[0]])}</span>${x?`<br><span class="small">${e(x.tag||'')} · ${e(fd(x.date))}</span>`:''}</td></tr>`})).join('')};
+table();
+fetch('versiuni.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.proiecte)return;V=j;const cur=document.querySelector('.unit[aria-pressed=true]');if(cur)show(cur.dataset.k);table();const a=document.getElementById('auto');if(a)a.textContent=`Versiunile proiectelor se verifică automat în fiecare zi; ultima verificare: ${fd(j.verificat)}.`}).catch(()=>{});
 }
 </script>
 </body>
