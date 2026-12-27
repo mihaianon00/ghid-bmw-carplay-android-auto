@@ -96,6 +96,7 @@ div.warn{margin-top:16px;max-width:880px}div.warn p:last-child{margin:0}
 .disc{font-size:15px;margin:14px 0 0;font-weight:600}
 .credits{columns:2 300px;column-gap:28px;padding-left:20px;margin:8px 0 0}
 .credits li{break-inside:avoid}
+.ios{margin-top:26px}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--muted)}.stack td:empty{display:none}}
 @media(prefers-reduced-motion:no-preference){.unit{transition:background .15s,border-color .15s}}
 </style>
@@ -290,7 +291,7 @@ div.warn{margin-top:16px;max-width:880px}div.warn p:last-child{margin:0}
 <ul>
 <li>Fără muzică: playerul GlucoDataAuto stă lângă hartă, cu valoarea, săgeata și graficul pe 2 ore.</li>
 <li>Cu muzică: Android Auto ține un singur player, dar notificările cu glicemia vin în continuare, iar <b>„Redă tare”</b> o citește cu voce tare.</li>
-<li>Pe CarPlay (iPhone), GlucoDataAuto nu merge: e doar pentru Android.</li>
+<li>GlucoDataAuto e doar pentru Android. Pentru iPhone, vezi mai jos variantele pentru CarPlay.</li>
 </ul>
 <p class="warn"><b>Atenție:</b> afișajul din mașină e doar informativ. Deciziile de tratament le iei după senzor sau după aplicația oficială. Nu te uita la ecran în timpul mersului: folosește citirea cu voce tare.</p>
 </div>
@@ -311,10 +312,34 @@ div.warn{margin-top:16px;max-width:880px}div.warn p:last-child{margin:0}
 <ul>
 <li>Without music: the GlucoDataAuto player sits next to the map, with the value, the arrow and a 2-hour graph.</li>
 <li>With music: Android Auto keeps one media player only, but glucose notifications keep coming, and <b>“Read aloud”</b> speaks the value.</li>
-<li>On CarPlay (iPhone), GlucoDataAuto does not work: it is for Android only.</li>
+<li>GlucoDataAuto is for Android only. For iPhone, see the CarPlay options below.</li>
 </ul>
 <p class="warn"><b>Note:</b> the display in the car is for information only. Make treatment decisions from your sensor or its official app. Don't look at the screen while driving: use read-aloud.</p>
 </div>
+</div>
+<div lang="ro" class="ios">
+<h3>Și pentru iPhone (CarPlay)</h3>
+<p>Pe iPhone, glicemia poate apărea pe CarPlay ca <b>Live Activity</b>, o plăcuță mică pe care iPhone-ul o afișează și pe ecranul mașinii. Oficial, Dexcom și Libre nu afișează glicemia pe CarPlay (doar pe Apple Watch), așa că e nevoie de o aplicație separată:</p>
+<div class="tbl"><table class="stack"><thead><tr><th>Aplicație</th><th>Cost</th><th>Ce face</th><th>Cât de sigur e</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/JohanDegraeve/xdripswift"><b>xDrip4iOS</b></a></td><td>gratuit, open-source</td><td>glicemia pe CarPlay, ca plăcuță simplă sau cu grafic</td><td>are setări dedicate pentru CarPlay în cod; proiect activ. Nu e în App Store-ul obișnuit: se instalează după instrucțiunile proiectului.</td></tr>
+<tr><td><a href="https://gluroo.com/support/cgm-blood-sugar-display-on-iphone-everywhere/"><b>Gluroo</b></a></td><td>App Store</td><td>afișare pe CarPlay, cere iOS 17.2+</td><td>declarat de producător</td></tr>
+<tr><td><a href="https://dulceglucosa.com/"><b>Dulce</b></a></td><td>App Store</td><td>card de glicemie pe CarPlay, cu Libre și Dexcom</td><td>declarat de producător</td></tr>
+<tr><td><a href="https://sugarsense.io/"><b>Sugar Sense</b></a></td><td>CarPlay în abonamentul plătit</td><td>glicemie pe CarPlay, cu Libre, Dexcom, Nightscout</td><td>declarat de producător</td></tr>
+<tr><td><b>GotCGM</b></td><td>App Store</td><td>Live Activities pe ecranul de blocare, ceas și CarPlay</td><td>declarat de producător</td></tr>
+</tbody></table></div>
+<p class="small"><b>Pe BMW cu NBT și CarPlay valinet: netestat încă.</b> Într-un test cu iPhone 17 Pro, CarPlay a afișat widget-uri pe ecranul NBT, deci e probabil să meargă. Dacă încerci, spune-ne rezultatul.</p>
+</div>
+<div lang="en" class="ios">
+<h3>And for iPhone (CarPlay)</h3>
+<p>On an iPhone, glucose can show on CarPlay as a <b>Live Activity</b>, a small card that the iPhone also shows on the car's screen. Officially, Dexcom and Libre don't show glucose on CarPlay (only on Apple Watch), so you need a separate app:</p>
+<div class="tbl"><table class="stack"><thead><tr><th>App</th><th>Cost</th><th>What it does</th><th>How sure</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/JohanDegraeve/xdripswift"><b>xDrip4iOS</b></a></td><td>free, open source</td><td>glucose on CarPlay, as a basic card or with a chart</td><td>has dedicated CarPlay settings in its code; an active project. Not in the regular App Store: install it as the project explains.</td></tr>
+<tr><td><a href="https://gluroo.com/support/cgm-blood-sugar-display-on-iphone-everywhere/"><b>Gluroo</b></a></td><td>App Store</td><td>a CarPlay display, needs iOS 17.2+</td><td>stated by the maker</td></tr>
+<tr><td><a href="https://dulceglucosa.com/"><b>Dulce</b></a></td><td>App Store</td><td>a glucose card on CarPlay, with Libre and Dexcom</td><td>stated by the maker</td></tr>
+<tr><td><a href="https://sugarsense.io/"><b>Sugar Sense</b></a></td><td>CarPlay in the paid subscription</td><td>glucose on CarPlay, with Libre, Dexcom, Nightscout</td><td>stated by the maker</td></tr>
+<tr><td><b>GotCGM</b></td><td>App Store</td><td>Live Activities on the lock screen, watch and CarPlay</td><td>stated by the maker</td></tr>
+</tbody></table></div>
+<p class="small"><b>On a BMW with NBT and valinet's CarPlay: not tested yet.</b> In a test with an iPhone 17 Pro, CarPlay showed widgets on the NBT screen, so it will probably work. If you try it, let us know.</p>
 </div>
 <p class="small"><span lang="ro">Proiecte:</span><span lang="en">Projects:</span> <a href="https://github.com/pachi81/GlucoDataHandler">GlucoDataHandler</a>, <a href="https://github.com/pachi81/GlucoDataAuto">GlucoDataAuto</a> <span lang="ro">(gratuite, open-source, MIT)</span><span lang="en">(free, open source, MIT)</span>.</p>
 </div>
@@ -402,6 +427,7 @@ const C=[
 ['Robert Nisipeanu, IterioDev','mgu Store','https://github.com/robertnisipeanu/mgu-store'],
 ['cauliflowermossgrape','MGU-SSH, idrive7-apps','https://github.com/cauliflowermossgrape/idrive7-8-ssh-root'],
 ['Michael Pach (pachi81)','GlucoDataHandler, GlucoDataAuto','https://github.com/pachi81/GlucoDataAuto'],
+[{ro:'Johan Degraeve și echipa xDrip4iOS',en:'Johan Degraeve and the xDrip4iOS team'},'xDrip4iOS','https://github.com/JohanDegraeve/xdripswift'],
 [{ro:'Toți proprietarii care au testat și au raportat',en:'Every owner who tested and reported'},{ro:'rapoartele lor fac posibile listele de compatibilitate',en:'their reports make the compatibility lists possible'},'https://github.com/valinet/nbt-aacp/blob/main/docs/COMPATIBILITY.md']
 ];
 let L='ro',V=null,K='nbt';
