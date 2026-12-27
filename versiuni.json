@@ -44,11 +44,11 @@
    "url": "https://github.com/mmsa-tech/nbt-tool/releases/tag/1.6.8"
   },
   "cosminr86/f10-idrive-dashboard": {
-   "tag": "v1.3.0-test.1",
-   "name": "F10 iDrive Dashboard v1.3.0-test.1 (test build, not tried in a car)",
-   "date": "2026-12-25",
-   "pre": true,
-   "url": "https://github.com/cosminr86/f10-idrive-dashboard/releases/tag/v1.3.0-test.1"
+   "tag": "v1.3.0",
+   "name": "F10 iDrive Dashboard v1.3.0",
+   "date": "2026-12-27",
+   "pre": false,
+   "url": "https://github.com/cosminr86/f10-idrive-dashboard/releases/tag/v1.3.0"
   },
   "st1ng/nbtevo-carplay-advanced": {
    "tag": "v2.0.0-rc.1",
@@ -58,11 +58,11 @@
    "url": "https://github.com/st1ng/nbtevo-carplay-advanced/releases/tag/v2.0.0-rc.1"
   },
   "Sq00ky/Supra-iDrive6-Android-Auto": {
-   "tag": "v1.9.133",
-   "name": "v1.9.133",
-   "date": "2026-12-15",
+   "tag": "v1.9.134",
+   "name": "v1.9.134",
+   "date": "2026-12-27",
    "pre": false,
-   "url": "https://github.com/Sq00ky/Supra-iDrive6-Android-Auto/releases/tag/v1.9.133"
+   "url": "https://github.com/Sq00ky/Supra-iDrive6-Android-Auto/releases/tag/v1.9.134"
   },
   "LeongKY/HUD-Plus": {
    "tag": "v1.0.7-g30.3",
@@ -114,11 +114,11 @@
    "url": "https://github.com/josemalm32/bmw-cic-androidauto/releases/tag/1.1.4-rc2"
   },
   "robertnisipeanu/mgu-store": {
-   "tag": "robertn_store@0.9.66",
-   "name": "Store 0.9.66",
-   "date": "2026-12-26",
+   "tag": "mgu-deploy@0.8.56",
+   "name": "Deploy tool 0.8.56",
+   "date": "2026-12-27",
    "pre": false,
-   "url": "https://github.com/robertnisipeanu/mgu-store/releases/tag/robertn_store%400.9.66"
+   "url": "https://github.com/robertnisipeanu/mgu-store/releases/tag/mgu-deploy%400.8.56"
   },
   "pachi81/GlucoDataAuto": {
    "tag": "2.2.1",
