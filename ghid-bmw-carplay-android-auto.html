@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ghid CarPlay și Android Auto BMW</title>
-<meta name="claude:search" content="Ghid pentru începători despre soluțiile gratuite care aduc Apple CarPlay, Android Auto și aplicații extra pe navigațiile BMW originale: CIC, NBT, NBT EVO, EntryNav2 și iDrive 7/8. Alegi navigația, vezi ce merge, pe ce mașini s-a testat și ce îți trebuie. Arată ca un selector cu carduri și tabele de compatibilitate.">
+<meta name="claude:search" content="Ghid pentru începători despre soluțiile gratuite care aduc Apple CarPlay, Android Auto și aplicații extra pe navigațiile BMW originale: CIC, NBT, NBT EVO, EntryNav2 și iDrive 7/8. Alegi navigația, vezi ce merge, pe ce mașini s-a testat și ce îți trebuie. Arată ca un selector cu carduri și tabele de compatibilitate, plus o secțiune ilustrată despre afișarea glicemiei lângă hartă în Android Auto.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -59,6 +59,35 @@ th{font-weight:600;color:var(--muted)}
 .alt{background:var(--card)}
 .case{border-left:6px solid var(--em);padding:6px 0 6px 16px;max-width:880px}
 footer{font-size:14px;color:var(--muted)}
+.mocks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:18px;margin:18px 0 6px}
+figure{margin:0}
+figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+.aa{position:relative;aspect-ratio:8/3;background:#111;border-radius:12px;display:grid;grid-template-columns:9% minmax(0,1fr) 34%;gap:6px;padding:8px;overflow:hidden;color:#fff;font-size:clamp(11px,1.6vw,14px)}
+.rail{display:flex;flex-direction:column;justify-content:space-around;align-items:center}
+.rail i{width:60%;aspect-ratio:1;border-radius:50%;background:#2c2c2c}
+.rail i:first-child{background:#00a86b}
+.map{position:relative;background:#e8efe9;border-radius:10px;overflow:hidden}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.map path{fill:none;stroke:#fff;stroke-width:9}
+.map path.route{stroke:#1a73e8;stroke-width:6}
+.pin{position:absolute;left:44%;top:52%;width:14px;height:14px;border-radius:50%;background:#1a73e8;border:3px solid #fff;box-shadow:0 0 0 6px rgba(26,115,232,.25)}
+.nav{position:absolute;left:6px;top:6px;background:#0b6b45;color:#fff;padding:4px 8px;border-radius:6px;font-weight:700}
+.gcard{background:#2a2a1e;border-radius:10px;padding:8px 10px;display:flex;flex-direction:column;gap:2px}
+.gcard small{color:#d8d07a}
+.gcard b{font-size:2.6em;line-height:1;color:#f2e35a}
+.gcard b em{font-style:normal;font-size:.6em}
+.gcard span{font-size:.85em;color:#ddd}
+.gcard svg{margin-top:auto;width:100%;height:30%}
+.gcard polyline{fill:none;stroke:#f2e35a;stroke-width:2;stroke-dasharray:2 3}
+.gcard.music{background:linear-gradient(160deg,#5b2a86,#1f1140)}
+.gcard.music small{color:#e9d5ff}.gcard .song{font-size:1.3em;color:#fff}
+.toast{position:absolute;left:11%;right:36%;top:10px;background:#2b2b2b;border-radius:10px;padding:8px 10px;box-shadow:0 6px 20px rgba(0,0,0,.5)}
+.toast b{display:block;font-size:1.3em}.toast span{font-size:.85em;color:#ccc}
+.toast div{display:flex;gap:6px;margin-top:6px}.toast u{text-decoration:none;background:#c7d2fe;color:#1e1b4b;border-radius:999px;padding:3px 10px;font-size:.85em}.toast u+u{background:#3a3a3a;color:#fff}
+.small{font-size:14px;color:var(--muted)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px;margin-top:10px}
+.two ol{padding-left:20px}
+.warn{background:var(--pink);padding:12px 14px;border-radius:6px}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--muted)}.stack td:empty{display:none}}
 @media(prefers-reduced-motion:no-preference){.unit{transition:background .15s,border-color .15s}}
 </style>
@@ -130,6 +159,55 @@ footer{font-size:14px;color:var(--muted)}
 <li>Video și aplicații de oglindire doar <b>cu mașina parcată</b> sau pentru pasager.</li>
 <li>Nu forța codarea TERMINAL_UI: la mai mulți proprietari a dat ecran negru. CarPlay și Android Auto merg pe NBT și fără ea.</li>
 </ul>
+</div>
+</section>
+
+<section class="band glu" id="diabet">
+<div class="wrap">
+<h2>6. Pentru diabetici: glicemia pe ecranul BMW-ului</h2>
+<p>Un avantaj mai puțin știut: odată ce ai Android Auto pe navigația originală, poți vedea <b>glicemia de la senzor (Dexcom, FreeStyle Libre și altele) chiar pe ecranul mașinii</b>, lângă hartă. Fără să iei telefonul în mână.</p>
+<div class="mocks">
+<figure>
+<div class="aa">
+<div class="rail"><i></i><i></i><i></i><i></i></div>
+<div class="map"><svg viewBox="0 0 300 160" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C80 100 120 60 300 70" /><path d="M40 0 C60 60 90 110 120 160" /><path d="M180 0 C170 50 200 110 260 160" /><path class="route" d="M30 150 C90 120 140 90 210 60 L260 40" /></svg><span class="pin"></span><span class="nav">↱ 300 m</span></div>
+<div class="gcard"><small>GlucoDataAuto</small><b>112 <em>→</em></b><span>mg/dL · Δ +1 · acum 2 min</span><svg viewBox="0 0 100 30" aria-hidden="true"><polyline points="0,20 15,18 30,22 45,16 60,14 75,15 100,13" /></svg></div>
+</div>
+<figcaption>Hartă în stânga, glicemia în cardul din dreapta al Android Auto.</figcaption>
+</figure>
+<figure>
+<div class="aa">
+<div class="rail"><i></i><i></i><i></i><i></i></div>
+<div class="map"><svg viewBox="0 0 300 160" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C90 50 150 110 300 100" /><path d="M120 0 C130 60 110 110 140 160" /><path class="route" d="M20 140 C80 120 150 110 280 30" /></svg><span class="pin"></span></div>
+<div class="gcard music"><small>Muzică</small><b class="song">Piesa preferată</b><span>▶ redare</span></div>
+<div class="toast"><b>Mare! 205 ↘</b><span>Δ −2 · atinge pentru a asculta</span><div><u>Redă tare</u><u>Ignoră</u></div></div>
+</div>
+<figcaption>Cu muzica pornită: glicemia apare ca notificare peste ecran, la valori noi și la alarme.</figcaption>
+</figure>
+</div>
+<p class="small">Ilustrații desenate pentru acest ghid, nu capturi reale; valorile sunt inventate.</p>
+<div class="two">
+<div>
+<h3>Cum se face (Android)</h3>
+<ol>
+<li>Pe telefon, aplicația senzorului rămâne cum e (de ex. Dexcom).</li>
+<li>Instalezi <a href="https://play.google.com/store/apps/details?id=de.michelinside.glucodatahandler"><b>GlucoDataHandler</b></a> din Magazin Play și alegi sursa: cititorul de notificări, LibreLinkUp, Dexcom Share, Juggluco, xDrip+, Nightscout, AndroidAPS și altele.</li>
+<li>Instalezi <a href="https://github.com/pachi81/GlucoDataAuto/releases/latest"><b>GlucoDataAuto</b></a> (APK din GitHub, de la autorul Michael Pach; nu e în Magazin Play).</li>
+<li>În Android Auto: modul dezvoltator, apoi <b>Unknown sources</b> pornit, plus notificările de mesaje pornite.</li>
+<li>În mașină: glicemia apare în cardul din dreapta (pagina GlucoDataAuto sau „Pentru tine”) și ca notificare.</li>
+</ol>
+</div>
+<div>
+<h3>Ce am văzut în test</h3>
+<ul>
+<li>Fără muzică: playerul GlucoDataAuto stă lângă hartă, cu valoarea, săgeata și graficul pe 2 ore.</li>
+<li>Cu muzică: Android Auto ține un singur player, dar notificările cu glicemia vin în continuare, iar <b>„Redă tare”</b> o citește cu voce tare.</li>
+<li>Pe CarPlay (iPhone), GlucoDataAuto nu merge: e doar pentru Android.</li>
+</ul>
+<p class="warn"><b>Atenție:</b> afișajul din mașină e doar informativ. Deciziile de tratament le iei după senzor sau după aplicația oficială. Nu te uita la ecran în timpul mersului: folosește citirea cu voce tare.</p>
+</div>
+</div>
+<p class="small">Proiecte: <a href="https://github.com/pachi81/GlucoDataHandler">GlucoDataHandler</a> și <a href="https://github.com/pachi81/GlucoDataAuto">GlucoDataAuto</a>, gratuite, open-source (MIT).</p>
 </div>
 </section>
 
