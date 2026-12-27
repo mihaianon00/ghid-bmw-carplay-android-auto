@@ -10,3 +10,5 @@ Datele vin din paginile oficiale ale proiectelor, la 27 decembrie 2026. Proiecte
 pagina fiecărui proiect înainte să instalezi. Toate sunt neoficiale și experimentale; le folosești pe propriul risc.
 
 Versiunile proiectelor se verifică automat zilnic (GitHub Actions, `.github/workflows/versiuni.yml`) și se scriu în `versiuni.json`, pe care pagina îl afișează. Când apare o versiune nouă se deschide un issue de notificare.
+
+**English:** the guide is bilingual (Romanian / English, RO | EN button at the top). Direct English link: https://mihaianon00.github.io/ghid-bmw-carplay-android-auto/?lang=en
