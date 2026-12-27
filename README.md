@@ -12,3 +12,9 @@ pagina fiecărui proiect înainte să instalezi. Toate sunt neoficiale și exper
 Versiunile proiectelor se verifică automat zilnic (GitHub Actions, `.github/workflows/versiuni.yml`) și se scriu în `versiuni.json`, pe care pagina îl afișează. Când apare o versiune nouă se deschide un issue de notificare.
 
 **English:** the guide is bilingual (Romanian / English, RO | EN button at the top). Direct English link: https://mihaianon00.github.io/ghid-bmw-carplay-android-auto/?lang=en
+
+## Mulțumiri și răspundere / Credits and responsibility
+
+Am strâns doar informațiile și am făcut ghidul; nu îmi însușesc niciun merit. Toate meritele sunt ale dezvoltatorilor proiectelor prezentate, cărora le mulțumesc. Soluțiile sunt gratuite, experimentale și negarantate, pe răspunderea fiecărui utilizator: dacă unitatea mașinii se strică, nici autorul ghidului, nici dezvoltatorii nu au nicio vină.
+
+I only gathered the information and made this guide; I claim no credit. All credit goes to the developers of the projects presented, and I thank them. The solutions are free, experimental and come with no warranty, at each user's own risk: if the car's head unit is damaged, neither the guide's author nor the developers are liable.

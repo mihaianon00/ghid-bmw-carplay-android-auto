@@ -92,6 +92,10 @@ figcaption{font-size:14px;color:var(--muted);margin-top:8px}
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px;margin-top:10px}
 .two ol{padding-left:20px}
 .warn{background:var(--pink);padding:12px 14px;border-radius:6px}
+div.warn{margin-top:16px;max-width:880px}div.warn p:last-child{margin:0}
+.disc{font-size:15px;margin:14px 0 0;font-weight:600}
+.credits{columns:2 300px;column-gap:28px;padding-left:20px;margin:8px 0 0}
+.credits li{break-inside:avoid}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--muted)}.stack td:empty{display:none}}
 @media(prefers-reduced-motion:no-preference){.unit{transition:background .15s,border-color .15s}}
 </style>
@@ -106,11 +110,13 @@ figcaption{font-size:14px;color:var(--muted);margin-top:8px}
 <h1>Merge CarPlay sau Android Auto pe navigația BMW-ului meu?</h1>
 <p>Proiectele gratuite din 2026 aduc CarPlay, Android Auto și aplicații extra pe navigația <b>originală</b> BMW, fără cutie MMI și fără să schimbi unitatea. Totul depinde de <b>ce navigație ai</b>. Alege-o mai jos și vezi ce merge, pe ce mașini s-a încercat și ce îți trebuie.</p>
 <div class="note"><b>Nu știi ce navigație ai?</b> Cel mai sigur: aplicația gratuită <a href="https://github.com/kdrcoding/bmw-headunit-carplay/releases/latest"><b>NBT CarPlay</b></a> (esysmax, pentru Windows; descarci arhiva .zip de la link, o dezarhivezi și pornești NBT-CarPlay.exe), cablul ENET în priza OBD, contactul pornit, butonul <b>Check</b>. Aplicația află singură unitatea și îți arată doar soluțiile ei. Pentru NBT mai e o metodă din mașină, fără laptop: <b>MENU → Navigație → OPTION → Versiunea sistemului de navigație</b>. Dacă harta are în nume <b>NEXT</b> și ultimul rând începe cu <b>NBT_</b>, ai NBT; cele două cifre după literă sunt anul (NBT_<b>K15</b>072A = 2015).</div>
+<p class="disc">Ghid neoficial, doar adunat de un utilizator: meritele sunt ale dezvoltatorilor. Soluții experimentale, pe propria răspundere. <a href="#credite">Mulțumiri și răspundere</a></p>
 </div>
 <div lang="en">
 <h1>Does CarPlay or Android Auto work on my BMW's navigation?</h1>
 <p>The free projects of 2026 bring CarPlay, Android Auto and extra apps to BMW's <b>original</b> navigation, with no MMI box and without replacing the head unit. It all depends on <b>which head unit you have</b>. Pick it below to see what works, which cars it was tried on and what you need.</p>
 <div class="note"><b>Not sure which head unit you have?</b> The surest way: the free <a href="https://github.com/kdrcoding/bmw-headunit-carplay/releases/latest"><b>NBT CarPlay</b></a> app (esysmax, for Windows; download the .zip from the link, unzip it and run NBT-CarPlay.exe), the ENET cable in the OBD port, ignition on, then the <b>Check</b> button. The app finds the head unit by itself and shows only its solutions. For NBT there is also a way from the car, without a laptop: <b>MENU → Navigation → OPTION → Navigation system version</b>. If the map's name contains <b>NEXT</b> and the last line starts with <b>NBT_</b>, you have an NBT; the two digits after the letter are the year (NBT_<b>K15</b>072A = 2015).</div>
+<p class="disc">An unofficial guide, only gathered by a user: all credit goes to the developers. Experimental solutions, at your own risk. <a href="#credite">Credits and responsibility</a></p>
 </div>
 </div>
 </header>
@@ -314,6 +320,28 @@ figcaption{font-size:14px;color:var(--muted);margin-top:8px}
 </div>
 </section>
 
+<section class="band" id="credite">
+<div class="wrap">
+<div lang="ro">
+<h2>8. Mulțumiri și răspundere</h2>
+<p><b>Eu doar am strâns aceste informații și am făcut acest ghid. Nu îmi însușesc niciun merit.</b> Toate meritele sunt ale dezvoltatorilor proiectelor prezentate aici, cărora le mulțumesc din suflet pentru aceste soluții, oferite gratuit:</p>
+</div>
+<div lang="en">
+<h2>8. Credits and responsibility</h2>
+<p><b>I only gathered this information and put this guide together. I claim no credit for any of it.</b> All credit goes to the developers of the projects presented here, and I sincerely thank them for these solutions, which they offer for free:</p>
+</div>
+<ul class="credits" id="credits"></ul>
+<div class="warn" lang="ro">
+<p><b>Pe propria răspundere.</b> Soluțiile sunt gratuite, dar sunt <b>experimentale și negarantate</b>. Fiecare utilizator le instalează și le folosește pe propria răspundere. Dacă unitatea mașinii (navigația) se strică sau nu mai funcționează, <b>nici eu, nici dezvoltatorii proiectelor nu avem nicio vină și nu răspundem</b> pentru vreo pagubă.</p>
+<p>Ghidul e informativ și neoficial. Nu are legătură cu BMW AG; numele de modele și mărcile aparțin proprietarilor lor.</p>
+</div>
+<div class="warn" lang="en">
+<p><b>At your own risk.</b> These solutions are free, but they are <b>experimental and come with no warranty</b>. Every user installs and uses them on their own responsibility. If the car's head unit (navigation) is damaged or stops working, <b>neither I nor the projects' developers are to blame or liable</b> for any damage.</p>
+<p>This guide is informational and unofficial. It is not affiliated with BMW AG; model names and trademarks belong to their owners.</p>
+</div>
+</div>
+</section>
+
 <footer class="band alt">
 <div class="wrap">
 <p><a href="ghid-bmw-carplay-android-auto.html" download="ghid-bmw-carplay-android-auto.html"><b><span lang="ro">Descarcă ghidul</span><span lang="en">Download the guide</span></b></a> <span lang="ro">(un singur fișier, se deschide în orice browser)</span><span lang="en">(one file, opens in any browser)</span> · <a href="https://github.com/mihaianon00/ghid-bmw-carplay-android-auto"><span lang="ro">pagina pe GitHub</span><span lang="en">GitHub page</span></a></p>
@@ -354,6 +382,28 @@ mgustore:{t:'mgu Store + MGU-SSH',u:'https://github.com/robertnisipeanu/mgu-stor
 };
 const T={ro:{sol1:'soluție',soln:'soluții',years:'Ani',cars:'Mașini',look:'Cum o recunoști',need:'Îți trebuie:',last:'Ultima versiune:',lab:{ok:'merge',part:'cu condiții',exp:'experimental'},th:['Soluție','Navigație','Ce aduce','Stadiu'],months:['ian','feb','mar','apr','mai','iun','iul','aug','sep','oct','noi','dec'],auto:d=>`Versiunile proiectelor se verifică automat în fiecare zi; lista s-a schimbat ultima dată pe ${d}.`,title:'Ghid CarPlay și Android Auto BMW'},
 en:{sol1:'solution',soln:'solutions',years:'Years',cars:'Cars',look:'How to spot it',need:'You need:',last:'Latest version:',lab:{ok:'works',part:'with conditions',exp:'experimental'},th:['Solution','Head unit','What it brings','Status'],months:['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],auto:d=>`The projects' versions are checked automatically every day; the list last changed on ${d}.`,title:'BMW CarPlay and Android Auto guide'}};
+const C=[
+['Valentin Radu (valinet)','nbt-aacp','https://github.com/valinet/nbt-aacp'],
+['JayJay3071',{ro:'nbt-android-auto, proiectul de la care a pornit totul',en:'nbt-android-auto, where it all started'},'https://github.com/JayJay3071/nbt-android-auto'],
+['esysmax / kdrcoding','NBT CarPlay','https://github.com/kdrcoding/bmw-headunit-carplay'],
+['nanaisu',{ro:'NBT-AAD (nucleul Android Auto și controller-ul)',en:'NBT-AAD (the Android Auto core and controller code)'},'https://github.com/Sq00ky/Supra-iDrive6-Android-Auto'],
+['Kamil Bugla (Kammelleon)','myNBT Apps','https://github.com/Kammelleon/myNBT-iD4-Apps'],
+['aurimelisprojects','nbt-wireless','https://github.com/aurimelisprojects/nbt-wireless'],
+['MMSA TECH','NBT Tool','https://github.com/mmsa-tech/nbt-tool'],
+['cosminr86','F10 iDrive Dashboard','https://github.com/cosminr86/f10-idrive-dashboard'],
+['st1ng','CarPlay Advanced Settings','https://github.com/st1ng/nbtevo-carplay-advanced'],
+['LeongKY','HUD Plus','https://github.com/LeongKY/HUD-Plus'],
+['CalgonDD','ID6 Apps','https://github.com/CalgonDD/Custom-ID6-Apps'],
+['Jiraiya43','EntryNav2-Android-Auto','https://github.com/Jiraiya43/EntryNav2-Android-Auto'],
+['Oğuz Karcan (oguzkarcan)','EntryNav2-CarPlay','https://github.com/oguzkarcan/EntryNav2-CarPlay'],
+['CallMeLewis','BoostDeck, ShiftDeck, Engine Fault Codes','https://github.com/CallMeLewis/EntryNav-Apps'],
+['wdijahah','bmw-cic-mmi (CarPlay CIC)','https://github.com/wdijahah/bmw-cic-mmi'],
+['josemalm32','AAPlugin (Android Auto CIC)','https://github.com/josemalm32/bmw-cic-androidauto'],
+['Robert Nisipeanu, IterioDev','mgu Store','https://github.com/robertnisipeanu/mgu-store'],
+['cauliflowermossgrape','MGU-SSH, idrive7-apps','https://github.com/cauliflowermossgrape/idrive7-8-ssh-root'],
+['Michael Pach (pachi81)','GlucoDataHandler, GlucoDataAuto','https://github.com/pachi81/GlucoDataAuto'],
+[{ro:'Toți proprietarii care au testat și au raportat',en:'Every owner who tested and reported'},{ro:'rapoartele lor fac posibile listele de compatibilitate',en:'their reports make the compatibility lists possible'},'https://github.com/valinet/nbt-aacp/blob/main/docs/COMPATIBILITY.md']
+];
 let L='ro',V=null,K='nbt';
 const tr=x=>x==null?'':(typeof x==='string'||Array.isArray(x))?x:x[L];
 const e=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -366,7 +416,8 @@ const drawUnits=()=>{units.innerHTML=Object.entries(S).map(([k,v])=>`<button cla
 const show=k=>{K=k;const v=S[k];for(const b of units.children)b.setAttribute('aria-pressed',b.dataset.k===k);const n=v.sol.length;det.innerHTML=`<div class="head"><div><h2>${e(v.n)}: ${n} ${n===1?T[L].sol1:T[L].soln}</h2><p>${e(tr(v.how))}</p></div><dl class="facts"><div><dt>${T[L].years}</dt><dd>${e(tr(v.when))}</dd></div><div><dt>${T[L].cars}</dt><dd>${e(tr(v.cars))}</dd></div><div><dt>${T[L].look}</dt><dd>${e(tr(v.look))}</dd></div></dl></div>${v.sol.map(card).join('')}`;try{localStorage.setItem('ghid-unit',k)}catch(_){}};
 const table=()=>{T[L].th.forEach((t,i)=>document.getElementById('th'+(i+1)).textContent=t);document.querySelector('#all tbody').innerHTML=Object.entries(S).flatMap(([k,v])=>v.sol.map(id=>{const p=P[id],x=V&&V.proiecte&&V.proiecte[repoOf(p.u)];return `<tr><td><a href="${e(p.u)}">${e(p.t)}</a></td><td>${e(v.n)}</td><td>${e(tr(p.w))}</td><td><span class="tag ${p.st[0]}">${e(T[L].lab[p.st[0]])}</span>${x?`<br><span class="small">${e(x.tag||'')} · ${e(fd(x.date))}</span>`:''}</td></tr>`})).join('');for(const c of document.querySelectorAll('#all td'))delete c.dataset.l};
 const autoLine=()=>{if(!V)return;const a=document.getElementById('auto');a.textContent=T[L].auto(fd(V.verificat))};
-const render=()=>{document.documentElement.lang=L;document.documentElement.dataset.lang=L;document.title=T[L].title;for(const b of document.querySelectorAll('.lang button'))b.setAttribute('aria-pressed',b.dataset.set===L);drawUnits();show(K);table();autoLine()};
+const credits=()=>{document.getElementById('credits').innerHTML=C.map(([w,p,u])=>`<li><b>${e(tr(w))}</b>: <a href="${e(u)}">${e(tr(p))}</a></li>`).join('')};
+const render=()=>{document.documentElement.lang=L;document.documentElement.dataset.lang=L;document.title=T[L].title;for(const b of document.querySelectorAll('.lang button'))b.setAttribute('aria-pressed',b.dataset.set===L);drawUnits();show(K);table();credits();autoLine()};
 const setLang=l=>{L=l==='en'?'en':'ro';try{localStorage.setItem('ghid-lang',L)}catch(_){}try{const u=new URL(location.href);u.searchParams.set('lang',L);history.replaceState(null,'',u)}catch(_){}render()};
 document.querySelector('.lang').addEventListener('click',ev=>{const b=ev.target.closest('button');if(b)setLang(b.dataset.set)});
 units.addEventListener('click',ev=>{const b=ev.target.closest('.unit');if(b)show(b.dataset.k)});
