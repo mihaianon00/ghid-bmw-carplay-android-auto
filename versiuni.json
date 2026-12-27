@@ -16,11 +16,11 @@
    "url": "https://github.com/JayJay3071/nbt-android-auto/releases/tag/v2026.12.14"
   },
   "kdrcoding/bmw-headunit-carplay": {
-   "tag": "v1.2.5",
-   "name": "NBT CarPlay 1.2.5",
-   "date": "2026-12-25",
+   "tag": "v1.2.6",
+   "name": "NBT CarPlay 1.2.6",
+   "date": "2026-12-27",
    "pre": false,
-   "url": "https://github.com/kdrcoding/bmw-headunit-carplay/releases/tag/v1.2.5"
+   "url": "https://github.com/kdrcoding/bmw-headunit-carplay/releases/tag/v1.2.6"
   },
   "aurimelisprojects/nbt-wireless": {
    "tag": "v2026.12.25",
@@ -65,11 +65,11 @@
    "url": "https://github.com/Sq00ky/Supra-iDrive6-Android-Auto/releases/tag/v1.9.134"
   },
   "LeongKY/HUD-Plus": {
-   "tag": "v1.0.7-g30.3",
-   "name": "HUD Plus G30 v1.0.7-g30.3",
-   "date": "2026-12-20",
-   "pre": true,
-   "url": "https://github.com/LeongKY/HUD-Plus/releases/tag/v1.0.7-g30.3"
+   "tag": "v1.1.0",
+   "name": "HUD Plus v1.1.0",
+   "date": "2026-12-27",
+   "pre": false,
+   "url": "https://github.com/LeongKY/HUD-Plus/releases/tag/v1.1.0"
   },
   "CalgonDD/Custom-ID6-Apps": {
    "tag": "v2.1.2",
@@ -79,18 +79,18 @@
    "url": "https://github.com/CalgonDD/Custom-ID6-Apps/releases/tag/v2.1.2"
   },
   "Jiraiya43/EntryNav2-Android-Auto": {
-   "tag": "v1.2.0-rc.8",
-   "name": "EntryNav2 (EntryEvo) Android Auto 1.2.0-rc.8",
-   "date": "2026-12-26",
+   "tag": "v1.2.0-rc.9",
+   "name": "EntryNav2 (EntryEvo) Android Auto 1.2.0-rc.9",
+   "date": "2026-12-27",
    "pre": true,
-   "url": "https://github.com/Jiraiya43/EntryNav2-Android-Auto/releases/tag/v1.2.0-rc.8"
+   "url": "https://github.com/Jiraiya43/EntryNav2-Android-Auto/releases/tag/v1.2.0-rc.9"
   },
   "oguzkarcan/EntryNav2-CarPlay": {
-   "tag": "v0.4.4-beta.3",
-   "name": "v0.4.4-beta.3",
-   "date": "2026-12-25",
+   "tag": "v0.4.4-beta.4",
+   "name": "v0.4.4-beta.4",
+   "date": "2026-12-27",
    "pre": true,
-   "url": "https://github.com/oguzkarcan/EntryNav2-CarPlay/releases/tag/v0.4.4-beta.3"
+   "url": "https://github.com/oguzkarcan/EntryNav2-CarPlay/releases/tag/v0.4.4-beta.4"
   },
   "CallMeLewis/EntryNav-Apps": {
    "tag": "v0.1.3",
@@ -114,11 +114,11 @@
    "url": "https://github.com/josemalm32/bmw-cic-androidauto/releases/tag/1.1.4-rc2"
   },
   "robertnisipeanu/mgu-store": {
-   "tag": "mgu-deploy@0.8.56",
-   "name": "Deploy tool 0.8.56",
+   "tag": "robertn_store@0.9.67",
+   "name": "Store 0.9.67",
    "date": "2026-12-27",
    "pre": false,
-   "url": "https://github.com/robertnisipeanu/mgu-store/releases/tag/mgu-deploy%400.8.56"
+   "url": "https://github.com/robertnisipeanu/mgu-store/releases/tag/robertn_store%400.9.67"
   },
   "pachi81/GlucoDataAuto": {
    "tag": "2.2.1",
@@ -133,6 +133,13 @@
    "date": "2026-12-21",
    "pre": false,
    "url": "https://github.com/pachi81/GlucoDataHandler/releases/tag/2.5.1.1"
+  },
+  "DennexA/NBT-Carplay-AndroidAuto": {
+   "tag": "",
+   "name": "",
+   "date": "2026-12-27",
+   "pre": false,
+   "url": "https://github.com/DennexA/NBT-Carplay-AndroidAuto/commits"
   }
  }
 }
