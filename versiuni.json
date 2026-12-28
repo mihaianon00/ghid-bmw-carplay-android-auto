@@ -1,12 +1,12 @@
 {
- "verificat": "2026-12-27",
+ "verificat": "2026-12-28",
  "proiecte": {
   "valinet/nbt-aacp": {
-   "tag": "v2026.12.27.174-f564d09d",
-   "name": "2026.12.27.174-f564d09d",
-   "date": "2026-12-27",
+   "tag": "v2026.12.28.182-94fa753f",
+   "name": "2026.12.28.182-94fa753f",
+   "date": "2026-12-28",
    "pre": true,
-   "url": "https://github.com/valinet/nbt-aacp/releases/tag/v2026.12.27.174-f564d09d"
+   "url": "https://github.com/valinet/nbt-aacp/releases/tag/v2026.12.28.182-94fa753f"
   },
   "JayJay3071/nbt-android-auto": {
    "tag": "v2026.12.14",
@@ -16,11 +16,11 @@
    "url": "https://github.com/JayJay3071/nbt-android-auto/releases/tag/v2026.12.14"
   },
   "kdrcoding/bmw-headunit-carplay": {
-   "tag": "v1.2.6",
-   "name": "NBT CarPlay 1.2.6",
+   "tag": "v1.3.0",
+   "name": "NBT CarPlay 1.3.0",
    "date": "2026-12-27",
    "pre": false,
-   "url": "https://github.com/kdrcoding/bmw-headunit-carplay/releases/tag/v1.2.6"
+   "url": "https://github.com/kdrcoding/bmw-headunit-carplay/releases/tag/v1.3.0"
   },
   "aurimelisprojects/nbt-wireless": {
    "tag": "v2026.12.25",
@@ -30,11 +30,11 @@
    "url": "https://github.com/aurimelisprojects/nbt-wireless/releases/tag/v2026.12.25"
   },
   "Kammelleon/myNBT-iD4-Apps": {
-   "tag": "v1.3.3",
-   "name": "myNBT Apps Manager 1.3.3",
-   "date": "2026-12-25",
+   "tag": "v1.4.0",
+   "name": "myNBT Apps Manager 1.4.0",
+   "date": "2026-12-28",
    "pre": false,
-   "url": "https://github.com/Kammelleon/myNBT-iD4-Apps/releases/tag/v1.3.3"
+   "url": "https://github.com/Kammelleon/myNBT-iD4-Apps/releases/tag/v1.4.0"
   },
   "mmsa-tech/nbt-tool": {
    "tag": "1.6.8",
@@ -65,11 +65,11 @@
    "url": "https://github.com/Sq00ky/Supra-iDrive6-Android-Auto/releases/tag/v1.9.134"
   },
   "LeongKY/HUD-Plus": {
-   "tag": "v1.1.0",
-   "name": "HUD Plus v1.1.0",
-   "date": "2026-12-27",
+   "tag": "v1.1.1",
+   "name": "HUD Plus v1.1.1",
+   "date": "2026-12-28",
    "pre": false,
-   "url": "https://github.com/LeongKY/HUD-Plus/releases/tag/v1.1.0"
+   "url": "https://github.com/LeongKY/HUD-Plus/releases/tag/v1.1.1"
   },
   "CalgonDD/Custom-ID6-Apps": {
    "tag": "v2.1.2",
@@ -79,11 +79,11 @@
    "url": "https://github.com/CalgonDD/Custom-ID6-Apps/releases/tag/v2.1.2"
   },
   "Jiraiya43/EntryNav2-Android-Auto": {
-   "tag": "v1.2.0-rc.9",
-   "name": "EntryNav2 (EntryEvo) Android Auto 1.2.0-rc.9",
-   "date": "2026-12-27",
+   "tag": "v1.2.0-rc.10",
+   "name": "EntryNav2 (EntryEvo) Android Auto 1.2.0-rc.10",
+   "date": "2026-12-28",
    "pre": true,
-   "url": "https://github.com/Jiraiya43/EntryNav2-Android-Auto/releases/tag/v1.2.0-rc.9"
+   "url": "https://github.com/Jiraiya43/EntryNav2-Android-Auto/releases/tag/v1.2.0-rc.10"
   },
   "oguzkarcan/EntryNav2-CarPlay": {
    "tag": "v0.4.4-beta.4",
