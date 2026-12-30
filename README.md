@@ -3,7 +3,7 @@
 Ghid pentru începători: alegi navigația mașinii (CIC, NBT, NBT EVO, EntryNav2, iDrive 7/8) și vezi ce soluții gratuite
 există, pe ce mașini s-au încercat și ce îți trebuie.
 
-Pentru NBT și CIC are și pași cu poze, unul câte unul. Capturile de ecran sunt din [NBT CarPlay](https://github.com/kdrcoding/bmw-headunit-carplay) de esysmax (GPL-3.0), decupate și marcate; desenele sunt făcute pentru ghid.
+Are pași cu poze, unul câte unul, pentru CIC, NBT, NBT EVO (iDrive 4 și iDrive 5/6), EntryNav2 și iDrive 7/8, pentru iPhone și Android. Doar pașii pentru NBT au fost încercați de noi pe o mașină. Capturile de ecran sunt din [NBT CarPlay](https://github.com/kdrcoding/bmw-headunit-carplay) de esysmax (GPL-3.0), decupate și marcate; desenele sunt făcute pentru ghid.
 
 - **Pagina:** https://mihaianon00.github.io/ghid-bmw-carplay-android-auto/
 - **Descarcă:** [ghid-bmw-carplay-android-auto.html](ghid-bmw-carplay-android-auto.html) (un singur fișier, se deschide în orice browser)
