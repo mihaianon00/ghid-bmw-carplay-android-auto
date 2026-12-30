@@ -6,7 +6,7 @@ există, pe ce mașini s-au încercat și ce îți trebuie.
 - **Pagina:** https://mihaianon00.github.io/ghid-bmw-carplay-android-auto/
 - **Descarcă:** [ghid-bmw-carplay-android-auto.html](ghid-bmw-carplay-android-auto.html) (un singur fișier, se deschide în orice browser)
 
-Datele vin din paginile oficiale ale proiectelor, la 27 decembrie 2026. Proiectele se schimbă aproape zilnic: verifică
+Datele vin din paginile oficiale ale proiectelor, la 30 decembrie 2026. Proiectele se schimbă aproape zilnic: verifică
 pagina fiecărui proiect înainte să instalezi. Toate sunt neoficiale și experimentale; le folosești pe propriul risc.
 
 Versiunile proiectelor se verifică automat zilnic (GitHub Actions, `.github/workflows/versiuni.yml`) și se scriu în `versiuni.json`, pe care pagina îl afișează. Când apare o versiune nouă se deschide un issue de notificare.

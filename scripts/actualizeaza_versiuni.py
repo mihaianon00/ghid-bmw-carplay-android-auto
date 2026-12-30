@@ -29,11 +29,21 @@ REPOS = [
     "robertnisipeanu/mgu-store",
     "pachi81/GlucoDataAuto",
     "pachi81/GlucoDataHandler",
+    "cars-done/NBT-EVO-ID4-AACP",
+    "ftojke/BMW-iDrive6-CarPlay-HUD",
+    "inotbarnacle/iDriveDeck",
+    "Metsavend/nbt-drivestats",
+    "hu-craft1/NBTmonitor",
+    "josemalm32/cic-bmw-diagnostics",
+    "wangshihao0726-lang/bmw-cic-sport-data",
+    "cauliflowermossgrape/idrive7-apps",
+    "robertnisipeanu/idrive-apps",
 ]
 
 # Doar urmărite: NU apar în ghid, dar o schimbare la ele deschide tot un issue de notificare.
 WATCH = {
     "DennexA/NBT-Carplay-AndroidAuto": "reîmpachetare valinet fără sursă; verifică dacă a publicat codul (surse/analiza-dennexa.md)",
+    "Viaszx/BMW_HU_Info": "fără program de descărcat din 2023; verifică dacă a publicat ceva",
 }
 
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
