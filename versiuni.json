@@ -176,6 +176,20 @@
    "pre": true,
    "url": "https://github.com/josemalm32/cic-bmw-diagnostics/releases/tag/v0.5.2"
   },
+  "josemalm32/cic-live-monitor": {
+   "tag": "v0.9.7",
+   "name": "BMW CIC Live Monitor 0.9.7 · Test version",
+   "date": "2026-12-30",
+   "pre": true,
+   "url": "https://github.com/josemalm32/cic-live-monitor/releases/tag/v0.9.7"
+  },
+  "Wozzify/EWESB-Coder-Cic": {
+   "tag": "V2.0.2",
+   "name": "V2.0.2",
+   "date": "2026-12-27",
+   "pre": false,
+   "url": "https://github.com/Wozzify/EWESB-Coder-Cic/releases/tag/V2.0.2"
+  },
   "wangshihao0726-lang/bmw-cic-sport-data": {
    "tag": "v1.1.11",
    "name": "BMW CIC Sport Data v1.1.11 — 通用安装包 · 读数恢复与安装修复 / Standard Installer",

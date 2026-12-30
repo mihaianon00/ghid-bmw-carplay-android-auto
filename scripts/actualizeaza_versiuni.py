@@ -35,6 +35,8 @@ REPOS = [
     "Metsavend/nbt-drivestats",
     "hu-craft1/NBTmonitor",
     "josemalm32/cic-bmw-diagnostics",
+    "josemalm32/cic-live-monitor",
+    "Wozzify/EWESB-Coder-Cic",
     "wangshihao0726-lang/bmw-cic-sport-data",
     "cauliflowermossgrape/idrive7-apps",
     "robertnisipeanu/idrive-apps",
