@@ -65,11 +65,11 @@
    "url": "https://github.com/Sq00ky/Supra-iDrive6-Android-Auto/releases/tag/v1.9.134"
   },
   "LeongKY/HUD-Plus": {
-   "tag": "v1.1.0-6wb.2",
-   "name": "HUD Plus F15/F30 6WB Parked Trial v1.1.0-6wb.2",
-   "date": "2026-12-29",
+   "tag": "v1.1.0-6wb.3",
+   "name": "HUD Plus F15/F30 6WB Parked Trial v1.1.0-6wb.3",
+   "date": "2026-12-30",
    "pre": true,
-   "url": "https://github.com/LeongKY/HUD-Plus/releases/tag/v1.1.0-6wb.2"
+   "url": "https://github.com/LeongKY/HUD-Plus/releases/tag/v1.1.0-6wb.3"
   },
   "CalgonDD/Custom-ID6-Apps": {
    "tag": "v2.2.0",
@@ -86,11 +86,11 @@
    "url": "https://github.com/Jiraiya43/EntryNav2-Android-Auto/releases/tag/v1.2.0-rc.12"
   },
   "oguzkarcan/EntryNav2-CarPlay": {
-   "tag": "v0.4.5-beta.2",
-   "name": "v0.4.5-beta.2",
-   "date": "2026-12-29",
-   "pre": true,
-   "url": "https://github.com/oguzkarcan/EntryNav2-CarPlay/releases/tag/v0.4.5-beta.2"
+   "tag": "installer-v1.0.1",
+   "name": "Desktop installer 1.0.1",
+   "date": "2026-12-30",
+   "pre": false,
+   "url": "https://github.com/oguzkarcan/EntryNav2-CarPlay/releases/tag/installer-v1.0.1"
   },
   "CallMeLewis/EntryNav-Apps": {
    "tag": "v0.1.3",
