@@ -37,6 +37,8 @@ REPOS = [
     "josemalm32/cic-bmw-diagnostics",
     "josemalm32/cic-live-monitor",
     "Wozzify/EWESB-Coder-Cic",
+    "tom-pryor/nbtapps",
+    "fskop123-lab/easy-aacp-app",
     "wangshihao0726-lang/bmw-cic-sport-data",
     "cauliflowermossgrape/idrive7-apps",
     "robertnisipeanu/idrive-apps",
