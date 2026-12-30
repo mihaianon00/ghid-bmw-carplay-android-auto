@@ -197,6 +197,20 @@
    "pre": false,
    "url": "https://github.com/tom-pryor/nbtapps/releases/tag/android-v0.11.0"
   },
+  "Yalozo/nbt-aad-usb-tools": {
+   "tag": "app-v0.1.23",
+   "name": "NBT-AAD PC 0.1.23 / Android 1.0.13",
+   "date": "2026-12-21",
+   "pre": false,
+   "url": "https://github.com/Yalozo/nbt-aad-usb-tools/releases/tag/app-v0.1.23"
+  },
+  "Carsmoto/MGU-Apps": {
+   "tag": "",
+   "name": "",
+   "date": "2026-12-06",
+   "pre": false,
+   "url": "https://github.com/Carsmoto/MGU-Apps/commits"
+  },
   "fskop123-lab/easy-aacp-app": {
    "tag": "v1.0-beta7",
    "name": "Easy AACP 1.0-beta7",

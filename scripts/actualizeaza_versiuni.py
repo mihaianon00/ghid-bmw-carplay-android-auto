@@ -38,6 +38,8 @@ REPOS = [
     "josemalm32/cic-live-monitor",
     "Wozzify/EWESB-Coder-Cic",
     "tom-pryor/nbtapps",
+    "Yalozo/nbt-aad-usb-tools",
+    "Carsmoto/MGU-Apps",
     "fskop123-lab/easy-aacp-app",
     "wangshihao0726-lang/bmw-cic-sport-data",
     "cauliflowermossgrape/idrive7-apps",
