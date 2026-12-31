@@ -301,20 +301,38 @@ footer.band{padding-block:28px}
 <div class="case" lang="ro">
 <p><b>BMW X4 F26 xDrive35i, 2015</b> (motor N55, MEVD17.2, cutie 8HP, xDrive), NBT original <b>NBT_K15072A</b>, controller cu touchpad, doar cameră de spate, telefon Samsung Galaxy S26 Ultra.</p>
 <ul>
-<li>Totul făcut cu <b>motorul pornit</b>, fără încărcător la baterie.</li>
+<li>Instalările de până pe 26 decembrie 2026: toate cu <b>motorul pornit</b>, fără încărcător la baterie.</li>
 <li>SSH deschis cu stick-ul din NBT CarPlay, apoi făcut permanent. Fără E-Sys: REMOTE_HMI era deja activ.</li>
 <li>Întâi nbt-android-auto (JayJay) 2026.12.14, apoi actualizare la <b>valinet/nbt-aacp 2026.12.25.154</b>: Android Auto, controller cu înclinare, touchpad, camera de spate testată de 5–10 ori.</li>
 <li><b>myNBT Apps</b> 1.3.3: 8 aplicații pentru N55 (Boost and torque, Trip and Fuel, Temperatures, Performance, G-Force, Acceleration Timer, Tuning Health, Fault memory), toate merg.</li>
+<li><b>Android Auto wireless (fără cablu), din 31 decembrie 2026:</b> stick Wi-Fi <b>TP-Link Archer T2U Nano</b> în portul USB al mașinii și actualizare la versiunea de test (pre-release) <b>valinet/nbt-aacp 2026.12.29.204</b>.
+<ol>
+<li>Am verificat pe laptop că stick-ul e modelul bun: ID-ul USB <code>2357:011E</code>.</li>
+<li>Am instalat versiunea 204 prin cablul de rețea OBD (ENET). Versiunea 154 a rămas ca rezervă în mașină.</li>
+<li>Am pus stick-ul în mașină și am bifat telefonul la Settings → Connections → Wireless.</li>
+<li>Prima încercare s-a oprit la „waiting for a phone over Bluetooth” (mașina aștepta telefonul), peste 3 minute.</li>
+<li><b>Ce a rezolvat:</b> am șters telefonul din mașină și mașina din telefon, apoi le-am asociat din nou. Android Auto a pornit singur, fără cablu, chiar și cu hotspotul telefonului pornit.</li>
+</ol>
+Verificat după aceea: camera de spate merge de 5 ori la rând, iar telefonul se reconectează singur după oprirea și pornirea mașinii. Urmează câteva zile de mers normal. Pașii de reasociere sunt mai jos, la „Ce cabluri și adaptoare să cumperi”.</li>
 <li>Lecții: <b>înclinarea controller-ului nu e apăsare</b> (butonul se împinge lateral, ținut de margini); un cablu USB lung și vechi dădea deconectări.</li>
 </ul>
 </div>
 <div class="case" lang="en">
 <p><b>BMW X4 F26 xDrive35i, 2015</b> (N55 engine, MEVD17.2, 8HP gearbox, xDrive), original NBT <b>NBT_K15072A</b>, controller with touchpad, rear camera only, Samsung Galaxy S26 Ultra phone.</p>
 <ul>
-<li>All done with the <b>engine running</b>, without a battery charger.</li>
+<li>The installs up to 26 December 2026: all with the <b>engine running</b>, without a battery charger.</li>
 <li>SSH opened with the NBT CarPlay stick, then made permanent. No E-Sys: REMOTE_HMI was already active.</li>
 <li>First nbt-android-auto (JayJay) 2026.12.14, then the update to <b>valinet/nbt-aacp 2026.12.25.154</b>: Android Auto, controller with tilt, touchpad, rear camera tested 5–10 times.</li>
 <li><b>myNBT Apps</b> 1.3.3: 8 apps for the N55 (Boost and torque, Trip and Fuel, Temperatures, Performance, G-Force, Acceleration Timer, Tuning Health, Fault memory), all working.</li>
+<li><b>Wireless Android Auto (no cable), since 31 December 2026:</b> a <b>TP-Link Archer T2U Nano</b> Wi-Fi stick in the car's USB port and an update to the test version (pre-release) <b>valinet/nbt-aacp 2026.12.29.204</b>.
+<ol>
+<li>We checked on the laptop that the stick is the right model: USB ID <code>2357:011E</code>.</li>
+<li>We installed version 204 over the OBD network cable (ENET). Version 154 stayed in the car as a fallback.</li>
+<li>We put the stick in the car and ticked the phone under Settings → Connections → Wireless.</li>
+<li>The first try stopped at “waiting for a phone over Bluetooth” (the car was waiting for the phone) for over 3 minutes.</li>
+<li><b>What fixed it:</b> we deleted the phone from the car and the car from the phone, then paired them again. Android Auto started by itself, with no cable, even with the phone's hotspot on.</li>
+</ol>
+Checked afterwards: the rear camera works 5 times in a row, and the phone reconnects by itself after the car is switched off and on. A few days of normal driving are still to come. The re-pairing steps are further down, under “Which cables and adapters to buy”.</li>
 <li>Lessons: <b>tilting the controller is not pressing it</b> (push the knob sideways, holding it by its edges); a long, old USB cable caused disconnects.</li>
 </ul>
 </div>
