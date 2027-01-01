@@ -1,5 +1,5 @@
 {
- "verificat": "2026-12-31",
+ "verificat": "2027-01-01",
  "proiecte": {
   "valinet/nbt-aacp": {
    "tag": "v2026.12.31.215-01e6d7f4",
@@ -79,18 +79,18 @@
    "url": "https://github.com/CalgonDD/Custom-ID6-Apps/releases/tag/v2.2.0"
   },
   "Jiraiya43/EntryNav2-Android-Auto": {
-   "tag": "v1.2.0-alpha.5",
-   "name": "EntryNav2 (EntryEvo) Android Auto 1.2.0-alpha.5 (test build: F-series arrows, music cuts, radio and the Assistant)",
+   "tag": "v1.2.0-rc.15",
+   "name": "EntryNav2 (EntryEvo) Android Auto 1.2.0-rc.15",
    "date": "2026-12-31",
    "pre": true,
-   "url": "https://github.com/Jiraiya43/EntryNav2-Android-Auto/releases/tag/v1.2.0-alpha.5"
+   "url": "https://github.com/Jiraiya43/EntryNav2-Android-Auto/releases/tag/v1.2.0-rc.15"
   },
   "oguzkarcan/EntryNav2-CarPlay": {
-   "tag": "v0.4.5-beta.3",
-   "name": "v0.4.5-beta.3",
-   "date": "2026-12-30",
+   "tag": "v0.4.5-beta.4",
+   "name": "v0.4.5-beta.4",
+   "date": "2027-01-01",
    "pre": true,
-   "url": "https://github.com/oguzkarcan/EntryNav2-CarPlay/releases/tag/v0.4.5-beta.3"
+   "url": "https://github.com/oguzkarcan/EntryNav2-CarPlay/releases/tag/v0.4.5-beta.4"
   },
   "CallMeLewis/EntryNav-Apps": {
    "tag": "v0.1.3",
@@ -114,11 +114,11 @@
    "url": "https://github.com/josemalm32/bmw-cic-androidauto/releases/tag/1.1.4-rc2"
   },
   "robertnisipeanu/mgu-store": {
-   "tag": "mgu-updater@0.8.103",
-   "name": "Updater 0.8.103",
-   "date": "2026-12-31",
+   "tag": "mgu-updater@0.8.104",
+   "name": "Updater 0.8.104",
+   "date": "2027-01-01",
    "pre": false,
-   "url": "https://github.com/robertnisipeanu/mgu-store/releases/tag/mgu-updater%400.8.103"
+   "url": "https://github.com/robertnisipeanu/mgu-store/releases/tag/mgu-updater%400.8.104"
   },
   "pachi81/GlucoDataAuto": {
    "tag": "2.2.1",
@@ -142,11 +142,11 @@
    "url": "https://github.com/cars-done/NBT-EVO-ID4-AACP/releases/tag/v1.8.1-beta"
   },
   "ftojke/BMW-iDrive6-CarPlay-HUD": {
-   "tag": "v0.9.2-rc7",
-   "name": "v0.9.2-rc7 | US distances match CarPlay",
-   "date": "2026-12-22",
-   "pre": true,
-   "url": "https://github.com/ftojke/BMW-iDrive6-CarPlay-HUD/releases/tag/v0.9.2-rc7"
+   "tag": "v0.9.2-beta",
+   "name": "v0.9.2-beta | F-series MOST support, combined lane arrows and navigation upgrades",
+   "date": "2026-12-31",
+   "pre": false,
+   "url": "https://github.com/ftojke/BMW-iDrive6-CarPlay-HUD/releases/tag/v0.9.2-beta"
   },
   "inotbarnacle/iDriveDeck": {
    "tag": "installer-v0.8.1",
@@ -156,11 +156,11 @@
    "url": "https://github.com/inotbarnacle/iDriveDeck/releases/tag/installer-v0.8.1"
   },
   "Metsavend/nbt-drivestats": {
-   "tag": "v0.5.4",
-   "name": "NBT-DriveStats v0.5.4 (R5.4) — Live xDrive X-Ray Torque Tile & Confirmed On-Road DPF Regen Request",
-   "date": "2026-12-27",
+   "tag": "v0.7.2",
+   "name": "v0.7.2 — 7x 3D Widescreen Studio Views, Complete BMW ISTA Service Suite & IBS/Fuel Fixes",
+   "date": "2026-12-31",
    "pre": false,
-   "url": "https://github.com/Metsavend/nbt-drivestats/releases/tag/v0.5.4"
+   "url": "https://github.com/Metsavend/nbt-drivestats/releases/tag/v0.7.2"
   },
   "hu-craft1/NBTmonitor": {
    "tag": "v1.8",
@@ -212,11 +212,11 @@
    "url": "https://github.com/Carsmoto/MGU-Apps/commits"
   },
   "fskop123-lab/easy-aacp-app": {
-   "tag": "v1.0-beta7",
-   "name": "Easy AACP 1.0-beta7",
-   "date": "2026-12-29",
+   "tag": "v1.0-beta9",
+   "name": "Easy AACP 1.0-beta9",
+   "date": "2027-01-01",
    "pre": false,
-   "url": "https://github.com/fskop123-lab/easy-aacp-app/releases/tag/v1.0-beta7"
+   "url": "https://github.com/fskop123-lab/easy-aacp-app/releases/tag/v1.0-beta9"
   },
   "wangshihao0726-lang/bmw-cic-sport-data": {
    "tag": "v1.1.11",
@@ -233,11 +233,11 @@
    "url": "https://github.com/cauliflowermossgrape/idrive7-apps/commits"
   },
   "robertnisipeanu/idrive-apps": {
-   "tag": "waze-on-cluster@0.21.8",
-   "name": "Maps on cluster 0.21.8",
-   "date": "2026-12-30",
+   "tag": "waze-on-cluster@0.21.9",
+   "name": "Maps on cluster 0.21.9",
+   "date": "2026-12-31",
    "pre": false,
-   "url": "https://github.com/robertnisipeanu/idrive-apps/releases/tag/waze-on-cluster%400.21.8"
+   "url": "https://github.com/robertnisipeanu/idrive-apps/releases/tag/waze-on-cluster%400.21.9"
   },
   "DennexA/NBT-Carplay-AndroidAuto": {
    "tag": "",
