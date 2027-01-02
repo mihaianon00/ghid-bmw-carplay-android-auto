@@ -1,12 +1,12 @@
 {
- "verificat": "2027-01-01",
+ "verificat": "2027-01-02",
  "proiecte": {
   "valinet/nbt-aacp": {
-   "tag": "v2026.12.31.215-01e6d7f4",
-   "name": "2026.12.31.215-01e6d7f4",
-   "date": "2026-12-31",
+   "tag": "v2027.01.02.230-18ce0e3a",
+   "name": "2027.01.02.230-18ce0e3a",
+   "date": "2027-01-02",
    "pre": true,
-   "url": "https://github.com/valinet/nbt-aacp/releases/tag/v2026.12.31.215-01e6d7f4"
+   "url": "https://github.com/valinet/nbt-aacp/releases/tag/v2027.01.02.230-18ce0e3a"
   },
   "JayJay3071/nbt-android-auto": {
    "tag": "v2026.12.14",
@@ -30,11 +30,11 @@
    "url": "https://github.com/aurimelisprojects/nbt-wireless/releases/tag/v2026.12.25"
   },
   "Kammelleon/myNBT-iD4-Apps": {
-   "tag": "v1.5.0",
-   "name": "myNBT Apps Manager 1.5.0",
-   "date": "2026-12-30",
-   "pre": false,
-   "url": "https://github.com/Kammelleon/myNBT-iD4-Apps/releases/tag/v1.5.0"
+   "tag": "test-pr192",
+   "name": "Test build: PR 192 (150 ms reader rest, N20 oil pressure, battery last charge), not car tested",
+   "date": "2027-01-01",
+   "pre": true,
+   "url": "https://github.com/Kammelleon/myNBT-iD4-Apps/releases/tag/test-pr192"
   },
   "mmsa-tech/nbt-tool": {
    "tag": "1.6.8",
@@ -79,18 +79,18 @@
    "url": "https://github.com/CalgonDD/Custom-ID6-Apps/releases/tag/v2.2.0"
   },
   "Jiraiya43/EntryNav2-Android-Auto": {
-   "tag": "v1.2.0-rc.15",
-   "name": "EntryNav2 (EntryEvo) Android Auto 1.2.0-rc.15",
-   "date": "2026-12-31",
-   "pre": true,
-   "url": "https://github.com/Jiraiya43/EntryNav2-Android-Auto/releases/tag/v1.2.0-rc.15"
+   "tag": "v1.2.0",
+   "name": "EntryNav2 (EntryEvo) Android Auto 1.2.0",
+   "date": "2027-01-01",
+   "pre": false,
+   "url": "https://github.com/Jiraiya43/EntryNav2-Android-Auto/releases/tag/v1.2.0"
   },
   "oguzkarcan/EntryNav2-CarPlay": {
-   "tag": "v0.4.5-beta.4",
-   "name": "v0.4.5-beta.4",
-   "date": "2027-01-01",
-   "pre": true,
-   "url": "https://github.com/oguzkarcan/EntryNav2-CarPlay/releases/tag/v0.4.5-beta.4"
+   "tag": "v0.4.5",
+   "name": "v0.4.5",
+   "date": "2027-01-02",
+   "pre": false,
+   "url": "https://github.com/oguzkarcan/EntryNav2-CarPlay/releases/tag/v0.4.5"
   },
   "CallMeLewis/EntryNav-Apps": {
    "tag": "v0.1.3",
@@ -135,11 +135,11 @@
    "url": "https://github.com/pachi81/GlucoDataHandler/releases/tag/2.5.1.1"
   },
   "cars-done/NBT-EVO-ID4-AACP": {
-   "tag": "v1.8.1-beta",
-   "name": "NBT Evo ID4 AACP 1.8.1 beta",
-   "date": "2026-12-31",
+   "tag": "v1.8.4-beta",
+   "name": "NBT Evo ID4 AACP 1.8.4 beta",
+   "date": "2027-01-02",
    "pre": false,
-   "url": "https://github.com/cars-done/NBT-EVO-ID4-AACP/releases/tag/v1.8.1-beta"
+   "url": "https://github.com/cars-done/NBT-EVO-ID4-AACP/releases/tag/v1.8.4-beta"
   },
   "ftojke/BMW-iDrive6-CarPlay-HUD": {
    "tag": "v0.9.2-beta",
@@ -156,18 +156,18 @@
    "url": "https://github.com/inotbarnacle/iDriveDeck/releases/tag/installer-v0.8.1"
   },
   "Metsavend/nbt-drivestats": {
-   "tag": "v0.7.2",
-   "name": "v0.7.2 — 7x 3D Widescreen Studio Views, Complete BMW ISTA Service Suite & IBS/Fuel Fixes",
-   "date": "2026-12-31",
+   "tag": "v0.7.3",
+   "name": "v0.7.3 — Fix ENGINE 3D Live RPM / Rail / Boost Polling & N57 Oil Pressure Readout",
+   "date": "2027-01-02",
    "pre": false,
-   "url": "https://github.com/Metsavend/nbt-drivestats/releases/tag/v0.7.2"
+   "url": "https://github.com/Metsavend/nbt-drivestats/releases/tag/v0.7.3"
   },
   "hu-craft1/NBTmonitor": {
-   "tag": "v1.8",
-   "name": "NBTmonitor V1.8 - 31.12.2026",
-   "date": "2026-12-30",
+   "tag": "V1.9",
+   "name": "NBTmonitor V1.9 - 01.01.2027",
+   "date": "2027-01-01",
    "pre": false,
-   "url": "https://github.com/hu-craft1/NBTmonitor/releases/tag/v1.8"
+   "url": "https://github.com/hu-craft1/NBTmonitor/releases/tag/V1.9"
   },
   "josemalm32/cic-bmw-diagnostics": {
    "tag": "v0.5.2",
@@ -228,16 +228,16 @@
   "cauliflowermossgrape/idrive7-apps": {
    "tag": "",
    "name": "",
-   "date": "2026-12-29",
+   "date": "2027-01-01",
    "pre": false,
    "url": "https://github.com/cauliflowermossgrape/idrive7-apps/commits"
   },
   "robertnisipeanu/idrive-apps": {
-   "tag": "waze-on-cluster@0.21.9",
-   "name": "Maps on cluster 0.21.9",
-   "date": "2026-12-31",
+   "tag": "waze-on-cluster@0.21.17",
+   "name": "Maps on cluster 0.21.17",
+   "date": "2027-01-01",
    "pre": false,
-   "url": "https://github.com/robertnisipeanu/idrive-apps/releases/tag/waze-on-cluster%400.21.9"
+   "url": "https://github.com/robertnisipeanu/idrive-apps/releases/tag/waze-on-cluster%400.21.17"
   },
   "DennexA/NBT-Carplay-AndroidAuto": {
    "tag": "",
